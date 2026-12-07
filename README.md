@@ -23,10 +23,10 @@ The final results are presented through a four-page interactive Power BI dashboa
 
 ## Repository Structure
 
-###Databricks                      # Databricks notebooks (.ipynb) organized by Medallion layers
-###Databricks_output_datasets      # Processed datasets (sentiment scores & FP-Growth rules) for BI
-###PowerBI_dashboard               # Power BI dashboard screenshots
-###README.md                       # Project overview, methodology, key insights, and dashboard preview
+Databricks                      # Databricks notebooks (.ipynb) organized by Medallion layers
+Databricks_output_datasets      # Processed datasets (sentiment scores & FP-Growth rules) for BI
+PowerBI_dashboard               # Power BI dashboard screenshots
+README.md                       # Project overview, methodology, key insights, and dashboard preview
 
 ## Scope & Data Sampling
 

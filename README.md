@@ -23,14 +23,10 @@ The final results are presented through a four-page interactive Power BI dashboa
 
 ## Repository Structure
 
-``text
-amazon-sentiment-fpgrowth-analytics/
-│
-├── Databricks/                      # Databricks notebooks (.ipynb) organized by Medallion layers
-├── Databricks_output_datasets/      # Processed datasets (sentiment scores & FP-Growth rules) for BI
-├── PowerBI_dashboard/               # Power BI project file (.pbix) and dashboard screenshots
-└── README.md                        # Project overview, methodology, key insights, and dashboard preview
-```
+###Databricks                      # Databricks notebooks (.ipynb) organized by Medallion layers
+###Databricks_output_datasets      # Processed datasets (sentiment scores & FP-Growth rules) for BI
+###PowerBI_dashboard               # Power BI dashboard screenshots
+###README.md                       # Project overview, methodology, key insights, and dashboard preview
 
 ## Scope & Data Sampling
 
@@ -42,9 +38,14 @@ Three product categories were selected using a Fact-Based Quota Sampling Framewo
 
 ## Key Insights & Findings
 
-1. Kitchen & Dining (Air Fryer): Convenience and ease of maintenance are the main factors mentioned in positive reviews. High-Lift association rules, such as {clean, easy, air}, show that ease of cleaning is an important selling point.
-2. Electronics (Wireless Headphones): This category received the highest average positive sentiment, with a VADER Compound Score of approximately 0.86. Positive feedback mainly relates to sound quality, battery life, and wearing comfort.
-3. Beauty & Personal Care (Face Serum): Ingredient-related keywords, such as "vitamin", showed a high Lift value of 25.57. The error analysis also revealed a limitation of the VADER lexicon model. Certain words describing existing skin conditions, such as "acne" and "damaged", may be classified as negative even when they appear in reviews describing positive treatment results.
+1. Kitchen & Dining (Air Fryer):
+Convenience and ease of maintenance are the main factors mentioned in positive reviews. High-Lift association rules, such as {clean, easy, air}, show that ease of cleaning is an important selling point.
+
+3. Electronics (Wireless Headphones):
+This category received the highest average positive sentiment, with a VADER Compound Score of approximately 0.86. Positive feedback mainly relates to sound quality, battery life, and wearing comfort.
+
+5. Beauty & Personal Care (Face Serum):
+Ingredient-related keywords, such as "vitamin", showed a high Lift value of 25.57. The error analysis also revealed a limitation of the VADER lexicon model. Certain words describing existing skin conditions, such as "acne" and "damaged", may be classified as negative even when they appear in reviews describing positive treatment results.
 
 ## Power BI Dashboard Preview
 

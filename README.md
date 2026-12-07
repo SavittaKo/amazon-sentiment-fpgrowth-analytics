@@ -1,7 +1,6 @@
 # Automated Deep Sentiment Analysis and Visualization of Customer Satisfaction on The Amazon Platform
 
-Developed an automated ETL pipeline using Databricks and Power BI to analyze customer
-feedback, optimizing operational efficiency and data-driven decision-making.
+Developed an automated data pipeline using Python, PySpark, and Databricks to collect, clean, and transform Amazon customer reviews. Applied sentiment analysis and association rule mining to extract customer insights and developed interactive Power BI dashboards to present the results and support data-driven decision-making.
 
 -----------------------
 
